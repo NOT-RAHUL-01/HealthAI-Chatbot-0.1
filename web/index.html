@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Healthcare Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chatbot-container">
+    <header>
+      <img src="https://img.icons8.com/color/96/health-book.png" alt="Healthcare" class="logo"/>
+      <h1>Healthcare Chatbot</h1>
+      <p class="subtitle">Your trusted assistant for preventive care, symptoms, and vaccination info</p>
+    </header>
+    <div class="lang-select">
+      <label for="lang">Language: </label>
+      <select id="lang">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+        <option value="bn">বাংলা</option>
+        <option value="te">తెలుగు</option>
+        <option value="mr">मराठी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="ur">اردو</option>
+        <option value="gu">ગુજરાતી</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="or">ଓଡ଼ିଆ</option>
+      </select>
+    </div>
+    <div class="alert" id="alert">
+      <strong>COVID-19 Alert:</strong> Cases rising in your area. <a href="#">See precautions</a>
+    </div>
+  
+    <div class="chat-window" id="chat-window">
+      <div class="message bot">
+        <span class="avatar">🤖</span>
+        Welcome! Ask me about healthcare, symptoms, or vaccines.
+      </div>
+      <!-- More messages will appear here -->
+    </div>
+    <form class="chat-form" id="chat-form">
+      <input type="text" id="chat-input" placeholder="Type your health question…" autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+    <div class="button" id="button">
+    <button><a href="registration.html" target="_blank">HOSPITAL REGISTRATION</a></button>
+  </div>
+  <div class="button" id="button">
+    <button><a href="vaccine.html" target="_blank">Vaccine Schedule</a></button>
+  </div>
+    <section class="info-section">
+      <h2>Did you know?</h2>
+      <ul>
+        <li>Vaccines prevent 2-3 million deaths every year.</li>
+        <li>Washing hands with soap reduces diarrheal diseases by up to 47%.</li>
+        <li>Early detection of symptoms saves lives.</li>
+      </ul>
+    </section>
+    <footer>
+      <p>Powered by AI | Data from <a href="#">Govt. Health Database</a></p>
+    </footer>
+  </div>
+  <script src="chatbot.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+body {
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.chatbot-container {
+  max-width: 100%;
+  margin: auto;
+  padding: 0 0 16px 0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.10);
+  overflow: hidden;
+}
+
+header {
+  background: #0070f3;
+  color: #fff;
+  padding: 24px 16px 16px 16px;
+  text-align: center;
+  border-radius: 0 0 32px 32px;
+  position: relative;
+}
+
+.logo {
+  width: 56px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  margin: 8px 0 0 0;
+  opacity: 0.9;
+}
+
+.lang-select {
+  margin: 16px 0 8px 0;
+  text-align: center;
+}
+
+.lang-select select {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #0070f3;
+  font-size: 1rem;
+}
+
+.alert {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin: 0 16px 12px 16px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.alert a {
+  color: #0070f3;
+  text-decoration: underline;
+}
+
+/* Button container */
+.button {
+  text-align: center;   /* beech me laane ke liye */
+  margin-top: 50px;   
+  margin-bottom: 50px;  /* upar se thoda gap */
+}
+
+/* Button styling */
+.button button {
+  background-color: #007BFF;   /* blue background */
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;          /* rounded corners */
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Anchor inside button */
+.button button a {
+  text-decoration: none;   /* underline hatane ke liye */
+  color: white;            /* text white */
+  font-size: 16px;
+  font-weight: bold;
+  display: block;          /* poore button ko clickable banane ke liye */
+}
+
+/* Hover effect */
+.button button:hover {
+  background-color: #0056b3;   /* dark blue on hover */
+  transform: scale(1.05);      /* thoda zoom effect */
+}
+
+
+
+
+  
+
+.chat-window {
+  height: 500px;
+  overflow-y: auto;
+  background: #f7fafd;
+  border: 1px solid #e3e8ee;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 50px 16px 12px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.message {
+  margin: 10px 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.message.bot {
+  justify-content: flex-start;
+}
+
+.message .avatar {
+  font-size: 1.3em;
+  margin-right: 4px;
+}
+
+.message.user .avatar {
+  display: none;
+}
+
+.message.user span, .message.user {
+  background: #d1e7dd;
+  color: #222;
+  border-radius: 16px 16px 2px 16px;
+  padding: 8px 14px;
+  max-width: 75%;
+  word-break: break-word;
+}
+
+.message.bot span, .message.bot {
+  background: #e7eaf6;
+  color: #222;
+  border-radius: 16px 16px 16px 2px;
+  padding: 8px 14px;
+  max-width: 75%;
+  word-break: break-word;
+}
+
+.chat-form {
+  display: flex;
+  gap: 8px;
+  margin: 0 16px 12px 16px;
+}
+
+.chat-form input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #b0b0b0;
+  font-size: 1rem;
+}
+
+.chat-form button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  background: #0070f3;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chat-form button:hover {
+  background: #005bb5;
+}
+
+.info-section {
+  background: #f0f8ff;
+  border-radius: 8px;
+  margin: 0 16px 12px 16px;
+  padding: 12px 16px;
+}
+
+.info-section h2 {
+  font-size: 1.1rem;
+  margin: 0 0 8px 0;
+  color: #0070f3;
+}
+
+.info-section ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.98rem;
+}
+
+footer {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #888;
+  margin-top: 8px;
+}
+
+footer a {
+  color: #0070f3;
+  text-decoration: underline;
+}
